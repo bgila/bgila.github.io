@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Boomtown: a proposed Innovation Heritage District for San Francisco</title>
+  <meta name="description" content="A proposal for an Innovation Heritage District in San Francisco, from Jackson Square to the northeast waterfront, with a map of the places where things were invented and founded.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:title" content="Boomtown: a proposed Innovation Heritage District">
+  <meta property="og:description" content="A proposal for an Innovation Heritage District in San Francisco, from Jackson Square to the northeast waterfront, with a map of the places where things were invented and founded.">
+  <meta property="og:image" content="https://barakgila.com/projects/sf/boomtown/og.png">
+  <meta property="og:image:width" content="2400">
+  <meta property="og:image:height" content="1260">
+  <meta property="og:url" content="https://barakgila.com/projects/sf/boomtown/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="boomtown.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="boomtown.js"></script>
+  <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="/projects/">&larr; Projects</a>
+    <div class="hero-top">
+      <h1>Boomtown</h1>
+      <p class="lede">A proposed Innovation Heritage District for San Francisco, running from Jackson Square to the northeast waterfront.</p>
+      <div class="hero-nav"><a href="#map-section">Explore the map</a><a href="#proposal">Read the proposal</a></div>
+    </div>
+    <div class="row" aria-hidden="true">
+      <figure class="banner "><div class="banner-art"><img src="images/banner-1.webp" width="512" height="1024" alt=""><span class="banner-name">BOOMTOWN</span></div></figure>
+      <figure class="banner "><div class="banner-art"><img src="images/banner-2.webp" width="512" height="1024" alt=""><span class="banner-name">BOOMTOWN</span></div></figure>
+      <figure class="banner dark"><div class="banner-art"><img src="images/banner-3.webp" width="512" height="1024" alt=""><span class="banner-name">BOOMTOWN</span></div></figure>
+      <figure class="banner dark"><div class="banner-art"><img src="images/banner-4.webp" width="512" height="1024" alt=""><span class="banner-name">BOOMTOWN</span></div></figure>
+      <figure class="banner "><div class="banner-art"><img src="images/banner-5.webp" width="512" height="1024" alt=""><span class="banner-name">BOOMTOWN</span></div></figure>
+      <figure class="banner "><div class="banner-art"><img src="images/banner-6.webp" width="512" height="1024" alt=""><span class="banner-name">BOOMTOWN</span></div></figure>
+    </div>
+  </div>
+</header>
+<main>
+
+<section>
+  <div class="wrap text">
+    <h2>San Francisco makes new things</h2>
+    <p>In 1927, Philo Farnsworth sent <a href="https://ohp.parks.ca.gov/ListedResources/Detail/941">an all-electronic television image</a> across his lab at Green and Sansome. In 1873, the <a href="https://www.sfmta.com/getting-around/muni/cable-cars/cable-car-history">first successful cable railway</a> climbed Clay Street. In 1968, Douglas Engelbart <a href="https://www.dougengelbart.org/firsts/dougs-1968-demo.html">demonstrated the mouse</a> at the Civic Auditorium.</p>
+    <p>The same city produced chocolate factories, banks, blue jeans, a rock magazine, and some of the best-known software and AI companies. Each of those stories has a real location.</p>
+    <p>This proposal would mark that history on the street, starting in the part of the city where Gold Rush commercial buildings still stand.</p>
+  </div>
+</section>
+
+<section class="map-sec" id="map-section">
+  <div class="wrap">
+    <h2>Where it happened</h2>
+    <p class="text intro">The map covers the whole city. Red pins fall inside the proposed boundary and navy pins fall outside it. Choose a site for its history and sources. <span id="count" aria-live="polite"></span></p>
+    <div class="filters" role="group" aria-label="Filter sites">
+      <button type="button" data-f="all" aria-pressed="true">All sites</button>
+      <button type="button" data-f="in" aria-pressed="false">In the district</button>
+      <button type="button" data-f="a" aria-pressed="false">1849 to 1899</button>
+      <button type="button" data-f="b" aria-pressed="false">1900 to 1959</button>
+      <button type="button" data-f="c" aria-pressed="false">1960 to 1989</button>
+      <button type="button" data-f="d" aria-pressed="false">1990 to now</button>
+    </div>
+    <div class="explorer">
+      <ol class="sites" id="sites"></ol>
+      <div id="map" role="region" aria-label="Map of invention and founding sites"></div>
+      <div class="legend"><span><i style="background:#d9431f"></i>Inside</span><span><i style="background:#14213d"></i>Outside</span><span><i class="box"></i>Proposed boundary</span><span>Use the map's layer control to add historic districts and existing cultural districts.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap text">
+    <h2>The boundary</h2>
+    <p>The proposed district connects two areas the city already protects as landmark districts: <a href="https://npgallery.nps.gov/GetAsset/88623de1-6869-4e8f-84e0-bd8b966be34b">Jackson Square</a>, designated in 1972, and the <a href="https://default.sfplanning.org/Preservation/walking_tours/Walking_Tour_NORTHEAST.pdf">Northeast Waterfront</a>, designated in 1983. It covers nearly all of Jackson Square, the waterfront district west of Front Street, the blocks between them, and the blocks around Levi's Plaza north to Greenwich Street. The line stops at Front Street to stay clear of the Embarcadero, where historic lamp posts are protected and Port property needs separate approval.</p>
+    <p>Three areas with strong histories are on the map but outside the line:</p>
+    <ul>
+      <li><b>South Park</b> sits entirely inside the SoMa Pilipinas cultural district, and city law says cultural districts <a href="https://gocodebook.com/library/us/ca/san-francisco-admin/title-4-supplemental-provisions-4/chapter-107-cultural-districts/sec.-107.4.-process-for-establishment-of-cultural-districts">should not overlap</a>.</li>
+      <li><b>Civic Center</b> is too far away. The same law says a district should be contiguous.</li>
+      <li><b>Telegraph Hill's residential blocks</b> are mostly zoned for housing, where <a href="https://media.api.sf.gov/documents/o0149-26.pdf">street banners are generally not allowed</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="fog banners" id="banners">
+  <div class="wrap">
+    <h2>The banners</h2>
+    <p class="text">Six designs, drawn at the city's maximum banner size of 36 by 72 inches. City rules let a sponsor's name or logo fill up to 15% of a banner.</p>
+    <label class="check"><input type="checkbox" id="strip"> Show the sponsor space</label>
+    <div class="row" id="banner-row">
+      <figure class="banner "><div class="banner-art"><img src="images/banner-1.webp" width="512" height="1024" alt="Banner artwork: gold rush port"><span class="banner-name">BOOMTOWN</span><span class="strip">Sponsor, 15%</span></div><figcaption><b>Gold Rush port</b>Ships and brick storefronts</figcaption></figure>
+      <figure class="banner "><div class="banner-art"><img src="images/banner-2.webp" width="512" height="1024" alt="Banner artwork: cable car"><span class="banner-name">BOOMTOWN</span><span class="strip">Sponsor, 15%</span></div><figcaption><b>Cable car</b>The Clay Street line, 1873</figcaption></figure>
+      <figure class="banner dark"><div class="banner-art"><img src="images/banner-3.webp" width="512" height="1024" alt="Banner artwork: television"><span class="banner-name">BOOMTOWN</span><span class="strip">Sponsor, 15%</span></div><figcaption><b>Television</b>Farnsworth's lab on Green Street</figcaption></figure>
+      <figure class="banner dark"><div class="banner-art"><img src="images/banner-4.webp" width="512" height="1024" alt="Banner artwork: riveted work pants"><span class="banner-name">BOOMTOWN</span><span class="strip">Sponsor, 15%</span></div><figcaption><b>Riveted work pants</b>The 1873 patent</figcaption></figure>
+      <figure class="banner "><div class="banner-art"><img src="images/banner-5.webp" width="512" height="1024" alt="Banner artwork: the mouse"><span class="banner-name">BOOMTOWN</span><span class="strip">Sponsor, 15%</span></div><figcaption><b>The mouse</b>Engelbart's 1968 demo</figcaption></figure>
+      <figure class="banner "><div class="banner-art"><img src="images/banner-6.webp" width="512" height="1024" alt="Banner artwork: networks"><span class="banner-name">BOOMTOWN</span><span class="strip">Sponsor, 15%</span></div><figcaption><b>Networks</b>Software and AI</figcaption></figure>
+    </div>
+    <div class="renders">
+      <figure><img src="images/street.webp" width="1536" height="1024" loading="lazy" alt="Rendering of three Boomtown banners on light poles along a brick commercial street"><figcaption>Concept for a street in the style of Jackson Square. AI-generated, not a real location.</figcaption></figure>
+      <figure><img src="images/park.webp" width="1536" height="1024" loading="lazy" alt="Rendering of two Boomtown banners on light poles beside a park"><figcaption>Concept for a park setting. AI-generated, not a real location.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="proposal">
+  <div class="wrap">
+    <h2>The proposal</h2>
+    <p class="text">Start with banners, which need a permit and a local sponsor but no vote. Use them to build support, then ask the Board of Supervisors to recognize the Innovation Heritage District formally.</p>
+    <div class="routes">
+      <div class="route"><div><h3>Neighborhood banners</h3><span class="tag">Do this first</span></div><div><p>A San Francisco nonprofit, cultural, promotional or civic organization can <a href="https://sfpublicworks.org/node/35249">apply to Public Works</a>. A neighborhood banner has to hang in the neighborhood and name it or represent it symbolically.</p><p>The sponsor pays for design, printing, installation and insurance.</p></div></div>
+      <div class="route"><div><h3>Board resolution</h3><span class="tag">Ask for this next</span></div><div><p>A supervisor could introduce a resolution recognizing the Innovation Heritage District. It would be symbolic and carry no funding.</p></div></div>
+      <div class="route"><div><h3>Official cultural district</h3><span class="tag">Would need a change in the law</span></div><div><p>The city has <a href="https://www.sf.gov/san-francisco-cultural-districts-program">ten cultural districts</a>. The <a href="https://sfbos.org/sites/default/files/o0126-18.pdf">2018 ordinance</a> defines them as places tied to a cultural or ethnic group that has historically been discriminated against, displaced and oppressed. This proposal does not meet that definition, so it would need an amendment or a separate program.</p></div></div>
+    </div>
+    <dl class="specs">
+      <div><dt>36 &times; 72 in</dt><dd>Maximum banner size</dd></div>
+      <div><dt>15%</dt><dd>Maximum sponsor area</dd></div>
+      <div><dt>$2 million</dt><dd>Liability insurance required</dd></div>
+      <div><dt>$358</dt><dd><a href="https://sfpublicworks.org/sites/default/files/permit_fee_schedule.pdf">Permit fee</a> per 20 banners, before any surcharge</dd></div>
+    </dl>
+    <div class="text">
+      <h3>What would count</h3>
+      <p>A site should pass three tests: something was invented, founded, made, financed or first shown there; the address is known; and a published source backs it up. Size, fame and current stock price would not matter. Places marked as context on the map would not qualify on their own.</p>
+      <h3>Next steps</h3>
+      <ol class="steps">
+        <li>Find an eligible sponsor. Groups active in the area include the <a href="https://www.jacksonsquaresf.org/become-a-member">Jackson Square Merchants Association</a>, the <a href="https://downtownsf.org/partnership/renewal-and-expansion">Downtown SF Partnership</a> and the <a href="https://bcnasf.org/about-us/">Barbary Coast Neighborhood Association</a>. None has been asked or has endorsed this.</li>
+        <li>Choose streets. Jackson, Pacific and Sansome are mostly commercial. The Embarcadero has <a href="https://www.sfbos.org/ftp/uploadedfiles/bdsupvrs/ordinances06/o0222-06.pdf">protected historic lamp posts</a>, so the plan avoids it.</li>
+        <li>Ask Public Works how long a neighborhood banner can stay up when it is not tied to an event. The <a href="https://sfpublicworks.org/sites/default/files/267-175%2C208%20-%20Amend%20and%20Rescind%20Order%20165%2C292.pdf">published rules</a> do not make this clear.</li>
+        <li>Hang a first set of 20 banners.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="against" id="against">
+  <div class="wrap">
+    <h2>The case against it</h2>
+    <div class="grid">
+      <div><h3>Cultural districts exist to fight displacement</h3><p>Many San Franciscans see tech as a cause of displacement. Giving it the same kind of recognition would strike them as backwards. That is one reason to start with banners and leave that program alone.</p></div>
+      <div><h3>The money is already spoken for</h3><p>Ten districts share <a href="https://sf.gov/information/overview-san-francisco-cultural-districts-program">about $3 million a year</a> in hotel tax. This proposal does not ask for any of it.</p></div>
+      <div><h3>City politics are divided</h3><p>On December 15, 2026, supervisors voted 6 to 5 to <a href="https://missionlocal.org/2026/12/san-francisco-pdr-zoning-laboratory-use-fielder/">send a bill adding review for labs in industrial zones back to committee</a>. A district celebrating industry would land in the middle of that argument.</p></div>
+      <div><h3>Silicon Valley has its own claim</h3><p>Much of the history of chips and computer hardware belongs to the Peninsula and South Bay. San Francisco's case rests on what happened inside the city.</p></div>
+      <div><h3>"Innovation" can mean anything</h3><p>Without a firm rule, the label could become advertising for whichever companies are popular. The three tests above are meant to prevent that.</p></div>
+      <div><h3>Most of the mapped sites are outside the line</h3><p>The computer demos, South Park startups and AI companies are elsewhere in the city. The proposed area is strongest on the Gold Rush economy and television, and its banners would stand for a citywide story.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap text">
+    <h2>Help shape it</h2>
+    <p>Know a site that belongs on the map, see a mistake, or run an organization that might sponsor the banners?</p>
+    <a class="btn" href="mailto:barak.gila@gmail.com?subject=Boomtown%20district">Email Barak</a>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>This is an independent draft proposal by Barak Gila. It is not a City of San Francisco project, and no organization has endorsed it.</p><p>Banner art and renderings were made with AI image tools. Map data is from OpenStreetMap contributors and DataSF. Each site's sources are listed with its map entry. Company names are used only to describe history and do not imply endorsement.</p></div></footer>
+</body>
+</html>

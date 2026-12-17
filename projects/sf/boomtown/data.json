@@ -1,0 +1,567 @@
+[
+ {
+  "id": "boudin",
+  "name": "Boudin Bakery",
+  "year": 1906,
+  "when": "At this address since 1906",
+  "addr": "399 10th Ave",
+  "lat": 37.78114,
+  "lng": -122.4688,
+  "summary": "Isidore Boudin's sourdough bakery dates to 1849. It has baked on 10th Avenue since 1906, when his widow Louise is credited with saving the starter from the fire.",
+  "sources": [
+   [
+    "SF legacy business filing",
+    "https://sf.gov/sites/default/files/2024-11/item_3b._lbr-2016-17-066_boudin_bakery.pdf"
+   ],
+   [
+    "Boudin history",
+    "https://boudinbakery.com/our-story/our-history/"
+   ]
+  ],
+  "note": "Much of this history comes from the company itself."
+ },
+ {
+  "id": "jackson-square",
+  "name": "Jackson Square",
+  "year": 1850,
+  "when": "Buildings from the 1850s and 1860s",
+  "addr": "Roughly Washington to Broadway, Columbus to Sansome",
+  "lat": 37.79689,
+  "lng": -122.40348,
+  "summary": "The Planning Department calls this the city's earliest surviving commercial area. Its brick buildings, most of them two or three stories, became a landmark district in 1972.",
+  "sources": [
+   [
+    "SF Planning walking tour",
+    "https://default.sfplanning.org/Preservation/walking_tours/Walking_Tour_JACKSON_SQUARE.pdf"
+   ],
+   [
+    "National Register",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/71000186"
+   ]
+  ],
+  "approx": true,
+  "context": true
+ },
+ {
+  "id": "folger",
+  "name": "Pioneer coffee mill, later Folgers",
+  "year": 1850,
+  "when": "May 1850",
+  "addr": "Powell St near Broadway",
+  "lat": 37.79742,
+  "lng": -122.41026,
+  "summary": "William Bovee opened a steam-powered coffee and spice mill and hired 15-year-old James Folger to help build it. Folger later bought in, and the company took his name.",
+  "sources": [
+   [
+    "National Register nomination",
+    "https://npgallery.nps.gov/GetAsset/ad9fd586-32ec-4a65-929b-1aabb60e8143"
+   ]
+  ],
+  "note": "The mill stood on Powell between Broadway and Pacific.",
+  "approx": true
+ },
+ {
+  "id": "wells-fargo",
+  "name": "Wells Fargo's first San Francisco office",
+  "year": 1852,
+  "when": "Mid-1852",
+  "addr": "424 Montgomery St",
+  "lat": 37.79315,
+  "lng": -122.40272,
+  "summary": "Henry Wells and William Fargo formed the company in New York to serve Gold Rush banking and shipping. Its first Pacific Coast headquarters was a brick building on Montgomery Street.",
+  "sources": [
+   [
+    "Pacific Coast Architecture Database",
+    "https://pcad.lib.washington.edu/building/20467/"
+   ],
+   [
+    "Wells Fargo history",
+    "https://history.wf.com/?p=7326"
+   ]
+  ],
+  "note": "The original building is gone, and the street number comes from a single source.",
+  "approx": true
+ },
+ {
+  "id": "telegraph",
+  "name": "California's first telegraph",
+  "year": 1853,
+  "when": "September 1853",
+  "addr": "Telegraph Hill",
+  "lat": 37.80238,
+  "lng": -122.40583,
+  "summary": "A signal station went up on the hill in 1849 to announce arriving ships. In 1853 it became one end of the state's first telegraph line, which ran eight miles to Point Lobos and gave the hill its name.",
+  "sources": [
+   [
+    "California Landmark 91",
+    "https://ohp.parks.ca.gov/ListedResources/Detail/91"
+   ]
+  ],
+  "approx": true
+ },
+ {
+  "id": "ghirardelli",
+  "name": "Ghirardelli chocolate factory",
+  "year": 1853,
+  "when": "1853",
+  "addr": "415 to 431 Jackson St",
+  "lat": 37.79645,
+  "lng": -122.40259,
+  "summary": "Domingo Ghirardelli opened a chocolate factory on the ground floor here, then bought the buildings next door in 1880. The factory moved to North Point Street in the 1890s.",
+  "sources": [
+   [
+    "SF Planning walking tour",
+    "https://default.sfplanning.org/Preservation/walking_tours/Walking_Tour_JACKSON_SQUARE.pdf"
+   ],
+   [
+    "Clio",
+    "https://theclio.com/entry/14904"
+   ],
+   [
+    "Pacific Coast Architecture Database",
+    "https://pcad.lib.washington.edu/building/10961"
+   ]
+  ],
+  "note": "Sources disagree on the year of the move. Another source reports a factory fire here in 1896."
+ },
+ {
+  "id": "lucas-turner",
+  "name": "Bank of Lucas, Turner & Co.",
+  "year": 1854,
+  "when": "1854",
+  "addr": "800 Montgomery St",
+  "lat": 37.79652,
+  "lng": -122.40341,
+  "summary": "A St. Louis bank built this branch to do business in the West. Its manager, who oversaw construction, was William Tecumseh Sherman, later the Civil War general.",
+  "sources": [
+   [
+    "SF Planning walking tour",
+    "https://default.sfplanning.org/Preservation/walking_tours/Walking_Tour_JACKSON_SQUARE.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "gibb",
+  "name": "Gibb-Sanborn warehouses",
+  "year": 1855,
+  "when": "1855",
+  "addr": "855 and 915 Front St",
+  "lat": 37.79923,
+  "lng": -122.40008,
+  "summary": "Daniel Gibb, a Scottish immigrant and Gold Rush pioneer, built twin brick warehouses on the waterfront. The outer walls survived the 1906 earthquake and fire.",
+  "sources": [
+   [
+    "SF Planning walking tour",
+    "https://default.sfplanning.org/Preservation/walking_tours/Walking_Tour_NORTHEAST.pdf"
+   ]
+  ],
+  "note": "This is context for the working port, not an invention site.",
+  "context": true
+ },
+ {
+  "id": "hotaling",
+  "name": "Hotaling building",
+  "year": 1866,
+  "when": "About 1866",
+  "addr": "451 Jackson St",
+  "lat": 37.79632,
+  "lng": -122.40275,
+  "summary": "A.P. Hotaling ran his liquor manufacturing business from this brick building and its neighbors across the alley for almost 50 years.",
+  "sources": [
+   [
+    "SF Planning walking tour",
+    "https://default.sfplanning.org/Preservation/walking_tours/Walking_Tour_JACKSON_SQUARE.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "levis-battery",
+  "name": "Levi Strauss & Co. and the riveted pants patent",
+  "year": 1873,
+  "when": "May 20, 1873",
+  "addr": "14 to 16 Battery St",
+  "lat": 37.79161,
+  "lng": -122.39956,
+  "summary": "Reno tailor Jacob Davis patented the use of metal rivets to strengthen pocket openings, with rights shared by Levi Strauss & Co. The company, based on Battery Street, began making riveted work pants in San Francisco.",
+  "sources": [
+   [
+    "Patent 139,121",
+    "https://patents.google.com/patent/US139121A/en"
+   ],
+   [
+    "National Archives",
+    "https://prologue.blogs.archives.gov/2010/05/20/forever-in-blue-jeansand-in-court/"
+   ],
+   [
+    "Company timeline",
+    "https://www.levistrauss.com/wp-content/uploads/2014/01/Levi-Strauss-and-Co-Timeline.pdf"
+   ]
+  ],
+  "note": "Street numbers have changed since, so the pin marks the block.",
+  "approx": true
+ },
+ {
+  "id": "cable-car",
+  "name": "Clay Street cable car",
+  "year": 1873,
+  "when": "August 2, 1873",
+  "addr": "Clay St at Kearny St",
+  "lat": 37.79445,
+  "lng": -122.4048,
+  "summary": "The first successful cable railway was tested here on August 2 and opened to the public on September 1. Andrew Hallidie promoted it, and William Eppelsheimer engineered it.",
+  "sources": [
+   [
+    "SFMTA",
+    "https://www.sfmta.com/getting-around/muni/cable-cars/cable-car-history"
+   ],
+   [
+    "California Landmark 500",
+    "https://ohp.parks.ca.gov/ListedResources/Detail/500"
+   ]
+  ],
+  "note": "The state plaque gives August 1 as the start date.",
+  "approx": true
+ },
+ {
+  "id": "fey",
+  "name": "Charles Fey's slot machine workshop",
+  "year": 1897,
+  "when": "1897 to 1906",
+  "addr": "406 Market St",
+  "lat": 37.79151,
+  "lng": -122.3983,
+  "summary": "Fey invented a three-reel slot machine in 1895 and made Liberty Bell machines in this workshop until the 1906 earthquake and fire destroyed it.",
+  "sources": [
+   [
+    "California Landmark 937",
+    "https://ohp.parks.ca.gov/ListedResources/Detail/937"
+   ]
+  ],
+  "note": "A plaque marks the site. The workshop itself is gone.",
+  "approx": true
+ },
+ {
+  "id": "bank-of-italy",
+  "name": "Bank of Italy",
+  "year": 1908,
+  "when": "August 17, 1908",
+  "addr": "552 Montgomery St",
+  "lat": 37.79457,
+  "lng": -122.40293,
+  "summary": "A.P. Giannini opened the bank that became Bank of America in 1904, in a former saloon nearby. After the 1906 fire it built this headquarters.",
+  "sources": [
+   [
+    "National Historic Landmark nomination",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78000754_text"
+   ],
+   [
+    "Pacific Coast Architecture Database",
+    "https://pcad.lib.washington.edu/building/16161"
+   ]
+  ],
+  "note": "This is the later headquarters. The 1904 office was destroyed in 1906."
+ },
+ {
+  "id": "taft",
+  "name": "\"San Francisco Knows How\"",
+  "year": 1911,
+  "when": "October 15, 1911",
+  "addr": "Cliff House, 1090 Point Lobos Ave",
+  "lat": 37.77855,
+  "lng": -122.51408,
+  "summary": "At a lunch here, President Taft said the 1915 world's fair was coming to San Francisco because the city knew how. The fair's official history credits that lunch for its motto, \"San Francisco Knows How.\"",
+  "sources": [
+   [
+    "San Francisco Call, 1911",
+    "https://www.loc.gov/resource/sn85066387/1911-10-16/ed-1/?sp=2"
+   ],
+   [
+    "Official fair history",
+    "https://archive.org/download/storyofexpositio01todd/storyofexpositio01todd_djvu.txt"
+   ]
+  ],
+  "note": "Taft is often quoted as saying \"the city that knows how.\" The 1911 newspaper report words it differently."
+ },
+ {
+  "id": "farnsworth",
+  "name": "Philo Farnsworth's television lab",
+  "year": 1927,
+  "when": "September 7, 1927",
+  "addr": "202 Green St",
+  "lat": 37.80041,
+  "lng": -122.40301,
+  "summary": "Farnsworth, then 21, and his assistants sent an all-electronic television image from one room to another.",
+  "sources": [
+   [
+    "California Landmark 941",
+    "https://ohp.parks.ca.gov/ListedResources/Detail/941"
+   ],
+   [
+    "FoundSF",
+    "https://www.foundsf.org/Television_invented_in_San_Francisco!%3F"
+   ],
+   [
+    "SF Planning walking tour",
+    "https://default.sfplanning.org/Preservation/walking_tours/Walking_Tour_NORTHEAST.pdf"
+   ]
+  ],
+  "note": "Earlier television systems used mechanical parts. The claim here is for the first all-electronic one."
+ },
+ {
+  "id": "north-face",
+  "name": "The North Face's first store",
+  "year": 1966,
+  "when": "October 26, 1966",
+  "addr": "308 Columbus Ave",
+  "lat": 37.79803,
+  "lng": -122.40675,
+  "summary": "Doug and Susie Tompkins opened a small ski and backpacking shop with a mail-order business.",
+  "sources": [
+   [
+    "Heddels",
+    "https://www.heddels.com/?p=131001"
+   ],
+   [
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/The_North_Face"
+   ]
+  ],
+  "note": "Based on secondary sources only."
+ },
+ {
+  "id": "rolling-stone",
+  "name": "Rolling Stone's first office",
+  "year": 1967,
+  "when": "Fall 1967",
+  "addr": "746 Brannan St",
+  "lat": 37.77426,
+  "lng": -122.4021,
+  "summary": "Jann Wenner and a mostly volunteer staff started the magazine with $7,500 in free loft space above a printer. The first issue was dated November 9.",
+  "sources": [
+   [
+    "Rolling Stone",
+    "https://au.rollingstone.com/culture/culture-news/rolling-stone-at-50-making-the-first-issue-1819"
+   ]
+  ],
+  "note": "This is the magazine's own account."
+ },
+ {
+  "id": "engelbart",
+  "name": "Douglas Engelbart's computer demo",
+  "year": 1968,
+  "when": "December 9, 1968",
+  "addr": "Civic Auditorium, 99 Grove St",
+  "lat": 37.77805,
+  "lng": -122.41731,
+  "summary": "Engelbart showed a conference audience the mouse, hypertext and video conferencing, working together on one system. It became known as the \"Mother of All Demos.\"",
+  "sources": [
+   [
+    "Doug Engelbart Institute",
+    "https://www.dougengelbart.org/firsts/dougs-1968-demo.html"
+   ],
+   [
+    "State Library",
+    "https://celebratecalifornia.library.ca.gov/december-9-1968-the-mother-of-all-demos/"
+   ]
+  ],
+  "note": "Some accounts, including the State Library's, place it next door in Brooks Hall."
+ },
+ {
+  "id": "gap",
+  "name": "The first Gap store",
+  "year": 1969,
+  "when": "August 1969",
+  "addr": "1950 Ocean Ave",
+  "lat": 37.72561,
+  "lng": -122.46344,
+  "summary": "Don and Doris Fisher opened a shop selling men's Levi's, records and tapes.",
+  "sources": [
+   [
+    "Gap Inc. history",
+    "https://www.gapinc.com/en-us/about/history"
+   ],
+   [
+    "SF Standard",
+    "https://sfstandard.com/arts-culture/the-gap-one-of-san-franciscos-most-iconic-businesses-has-come-undone/"
+   ]
+  ]
+ },
+ {
+  "id": "apple-ii",
+  "name": "Apple II debut",
+  "year": 1977,
+  "when": "April 16 to 17, 1977",
+  "addr": "Civic Auditorium and Brooks Hall",
+  "lat": 37.77845,
+  "lng": -122.4169,
+  "summary": "Steve Jobs and Steve Wozniak presented the Apple II at the first West Coast Computer Faire, which drew more than 12,000 visitors.",
+  "sources": [
+   [
+    "Computer History Museum",
+    "https://www.computerhistory.org/collections/catalog/102706805"
+   ],
+   [
+    "ABC7",
+    "https://abc7news.com/post/the-tech-demo-that-changed-silicon-valley/4848600/"
+   ]
+  ],
+  "note": "The fair used both halls.",
+  "approx": true
+ },
+ {
+  "id": "dolby",
+  "name": "Dolby Laboratories",
+  "year": 1980,
+  "when": "At this address from 1980",
+  "addr": "100 Potrero Ave",
+  "lat": 37.76808,
+  "lng": -122.40828,
+  "summary": "Ray Dolby founded his audio company in London in 1965 and moved it to San Francisco in 1976. This was its longtime headquarters.",
+  "sources": [
+   [
+    "Electronic Design",
+    "https://www.electronicdesign.com/technologies/components/article/21795627/ray-dolby-a-breaker-of-sound-barriers"
+   ],
+   [
+    "SEC filing",
+    "https://www.sec.gov/Archives/edgar/data/0001308547/000119312504200308/ds1.htm"
+   ]
+  ]
+ },
+ {
+  "id": "levis-plaza",
+  "name": "Levi's Plaza",
+  "year": 1981,
+  "when": "1981",
+  "addr": "1155 Battery St",
+  "lat": 37.80172,
+  "lng": -122.4023,
+  "summary": "Levi Strauss & Co. moved its headquarters below Telegraph Hill in 1981. Landscape architect Lawrence Halprin designed the plaza.",
+  "sources": [
+   [
+    "FoundSF",
+    "https://www.foundsf.org/Levi's_Plaza"
+   ]
+  ],
+  "note": "This is a later headquarters, not where the company started.",
+  "context": true
+ },
+ {
+  "id": "multimedia-gulch",
+  "name": "Multimedia Gulch",
+  "year": 1994,
+  "when": "Early to mid 1990s",
+  "addr": "South Park and nearby SoMa",
+  "lat": 37.78159,
+  "lng": -122.39397,
+  "summary": "Software, animation and media companies filled converted warehouses near the Bay Bridge. A 1994 Fortune article named Wired and Macromedia among them.",
+  "sources": [
+   [
+    "Fortune, archived",
+    "https://web.archive.org/web/2id_/https://money.cnn.com/magazines/fortune/fortune_archive/1994/03/07/79070/index.htm"
+   ],
+   [
+    "Newsweek",
+    "https://www.newsweek.com/revolution-starts-here-192332"
+   ]
+  ],
+  "note": "The companies were spread across the area, so the pin marks South Park.",
+  "approx": true
+ },
+ {
+  "id": "salesforce",
+  "name": "Salesforce's first office",
+  "year": 1999,
+  "when": "1999",
+  "addr": "1449 Montgomery St",
+  "lat": 37.80238,
+  "lng": -122.40495,
+  "summary": "Marc Benioff and three co-founders started work in a one-bedroom apartment they called the Laboratory.",
+  "sources": [
+   [
+    "Salesforce",
+    "https://www.salesforce.com/blog/salesforce-san-francisco-1999/"
+   ]
+  ]
+ },
+ {
+  "id": "twitter",
+  "name": "Twitter at Odeo",
+  "year": 2006,
+  "when": "2006",
+  "addr": "164 South Park",
+  "lat": 37.78117,
+  "lng": -122.39478,
+  "summary": "Twitter began as a side project at the podcasting startup Odeo. Jack Dorsey dated the key conversations to February 2006.",
+  "sources": [
+   [
+    "MIT Technology Review",
+    "https://www.technologyreview.com/2007/10/15/223453/what-is-he-doing/"
+   ],
+   [
+    "Office Snapshots",
+    "https://officesnapshots.com/articles/the-history-of-twitters-offices"
+   ],
+   [
+    "TechCrunch",
+    "https://techcrunch.com/2010/11/17/instagram-twitter-office"
+   ]
+  ]
+ },
+ {
+  "id": "airbnb",
+  "name": "Airbnb's first guests",
+  "year": 2007,
+  "when": "October 2007",
+  "addr": "Rausch St",
+  "lat": 37.77649,
+  "lng": -122.40975,
+  "summary": "Two of the founders hosted three guests in their SoMa apartment.",
+  "sources": [
+   [
+    "Airbnb",
+    "https://news.airbnb.com/our-commitment-to-our-hometown-san-francisco/"
+   ]
+  ],
+  "note": "The sources give the street but not the number.",
+  "approx": true
+ },
+ {
+  "id": "openai",
+  "name": "OpenAI's early headquarters",
+  "year": 2016,
+  "when": "About 2016 to 2024",
+  "addr": "3180 18th St",
+  "lat": 37.76232,
+  "lng": -122.41468,
+  "summary": "OpenAI spent its early years in the Pioneer Building, a 1902 trunk factory in the Mission.",
+  "sources": [
+   [
+    "The Real Deal",
+    "https://therealdeal.com/sanfrancisco/2024/08/26/openai-exits-san-francisco-hq-after-split-with-elon-musk"
+   ],
+   [
+    "Clio",
+    "https://theclio.com/entry/188665"
+   ]
+  ],
+  "note": "Sources differ on the move-in date, and this was not its first workplace."
+ },
+ {
+  "id": "cerebral-valley",
+  "name": "\"Cerebral Valley\"",
+  "year": 2023,
+  "when": "By early 2023",
+  "addr": "Hayes Valley",
+  "lat": 37.77669,
+  "lng": -122.42294,
+  "summary": "AI founders gathered in shared live-work houses around Hayes Valley, and some began using this nickname.",
+  "sources": [
+   [
+    "SF Standard",
+    "https://sfstandard.com/technology/what-is-cerebral-valley-san-franciscos-nerdiest-new-neighborhood"
+   ]
+  ],
+  "approx": true
+ }
+]
